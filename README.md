@@ -31,3 +31,5 @@ Open `index.html` in any browser. That's it.
 ## Design notes
 
 The whole game is the tide clock: burst on your three Ember rounds, turtle through the Tidekeeper's three. Shield decay and the 2-HP reshuffle tax keep games from stalling, so a duel finishes in about five minutes. The AI is deliberately readable — it heals when hurt, guards on your tide, and won't suicide with Ember Gambit — so losing teaches you the clock instead of feeling random.
+[![make.fun](https://make.fun/badge/best-card-game-20261218-0000.svg)](https://make.fun/bounty/best-card-game-20261218-0000) [![rank](https://make.fun/badge/best-card-game-20261218-0000/nianjiudev-svg/make-fun-card-game/rank.svg)](https://make.fun/bounty/best-card-game-20261218-0000/leaderboard) [![reward](https://make.fun/badge/best-card-game-20261218-0000/nianjiudev-svg/make-fun-card-game/reward.svg)](https://make.fun/bounty/best-card-game-20261218-0000)
+
